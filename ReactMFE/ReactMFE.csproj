@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>697faf07-0004-49c4-a7bb-c174a28826f6</UserSecretsId>
+    <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Remove="ClientApp\babel.config.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="ClientApp\public\index.html" />
+    <Content Include="ClientApp\src\index.tsx" />
+    <Content Include="ClientApp\src\App.tsx" />
+    <Content Include="ClientApp\webpack.config.js" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="ClientApp\babel.config.json" />
+    <None Include="ClientApp\tsconfig.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.23.0" />
+  </ItemGroup>
+
+</Project>
